@@ -1,0 +1,19 @@
+{
+    "scripts": {
+        "start": "ts-node getItems.ts"
+    },
+    "type": "module",
+    "dependencies": {
+        "canvas": "^3.2.0",
+        "path2d": "^0.3.1",
+        "shapefile": "^0.6.6",
+        "ts-node": "^10.9.2",
+        "unidecode": "^1.1.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.13.13",
+        "@types/shapefile": "^0.6.4",
+        "@types/unidecode": "^1.1.0",
+        "typescript": "^5.8.2"
+    }
+}
